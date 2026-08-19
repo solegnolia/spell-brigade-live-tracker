@@ -3,6 +3,19 @@
 A local, read-only dashboard for tracking hero rank progress, XP and gold
 during a run in *The Spell Brigade*.
 
+## Download for Windows
+
+[**Download the portable app (ZIP)**](https://github.com/solegnolia/spell-brigade-live-tracker/releases/latest/download/SpellBrigadeLiveTracker-1.0.0.zip)
+
+Do **not** use GitHub's **Code → Download ZIP** button to run the tracker.
+That archive contains source code only. Download the portable ZIP above, then:
+
+1. Extract the ZIP anywhere on your computer.
+2. Run `Start_Live_Tracker.cmd`.
+3. The dashboard opens automatically in your default browser.
+
+Python and Node.js are not required.
+
 ## Features
 
 - Live hero rank and current rank XP progress
@@ -14,15 +27,7 @@ during a run in *The Spell Brigade*.
 
 ## Download and run
 
-1. Download and extract the **portable ZIP** from the [latest release](https://github.com/solegnolia/spell-brigade-live-tracker/releases/latest).
-2. Start `Start_Live_Tracker.cmd`.
-3. The dashboard opens automatically in your default browser.
-4. If needed, open `http://127.0.0.1:8766/` manually.
-
-The packaged application does not require Python or Node.js.
-
-> The **Code → Download ZIP** button contains source code only. It does not
-> include the executable. Use GitHub Releases to download the ready-to-run app.
+If the browser does not open automatically, go to `http://127.0.0.1:8766/`.
 
 ## Safety
 
