@@ -12,13 +12,17 @@ during a run in *The Spell Brigade*.
 - Russian and English interface languages
 - Local-only operation: the dashboard does not send data over the internet
 
-## Run the tracker
+## Download and run
 
-1. Start `release/SpellBrigadeTracker.exe`.
-2. The dashboard opens automatically in your default browser.
-3. If needed, open `http://127.0.0.1:8766/` manually.
+1. Download and extract the **portable ZIP** from the [latest release](https://github.com/solegnolia/spell-brigade-live-tracker/releases/latest).
+2. Start `Start_Live_Tracker.cmd`.
+3. The dashboard opens automatically in your default browser.
+4. If needed, open `http://127.0.0.1:8766/` manually.
 
 The packaged application does not require Python or Node.js.
+
+> The **Code → Download ZIP** button contains source code only. It does not
+> include the executable. Use GitHub Releases to download the ready-to-run app.
 
 ## Safety
 
