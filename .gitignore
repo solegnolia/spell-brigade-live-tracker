@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local tracker state
+dashboard_settings.json
+live_run_checkpoint.json
+run_timeline.json
+runout.txt
+runerr.txt
+
+# PyInstaller output
+build/
+release/
+*.spec
+
+# Editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
