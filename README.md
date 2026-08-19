@@ -37,3 +37,7 @@ Then open `http://127.0.0.1:8766/`.
 
 This is an unofficial community project and is not affiliated with
 Bolt Blaster Games.
+
+## Development note
+
+This project was created with assistance from ChatGPT.
